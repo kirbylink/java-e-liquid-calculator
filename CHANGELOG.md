@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.2.8] - 2027-01-01
+### Changed
+- Update Maven dependencies
+
 ## [v1.2.7] - 2026-12-01
 ### Changed
 - Update Maven dependencies
@@ -131,6 +135,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Detailed help output for command-line parameters.
 
 [unreleased]: https://github.com/kirbylink/java-e-liquid-calculator/compare/main...HEAD
+[v1.2.8]: https://github.com/kirbylink/java-e-liquid-calculator/compare/v1.2.7...v1.2.8
 [v1.2.7]: https://github.com/kirbylink/java-e-liquid-calculator/compare/v1.2.6...v1.2.7
 [v1.2.6]: https://github.com/kirbylink/java-e-liquid-calculator/compare/v1.2.5...v1.2.6
 [v1.2.5]: https://github.com/kirbylink/java-e-liquid-calculator/compare/v1.2.4...v1.2.5
